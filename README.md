@@ -1,5 +1,4 @@
-# Repository for final project
-Final project
+
 # Emotion Detection Web App (NLP + Flask)
 
 A Flask web application that analyzes user text and returns emotion scores (`anger`, `disgust`, `fear`, `joy`, `sadness`) along with the dominant emotion.
